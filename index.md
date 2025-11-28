@@ -59,13 +59,13 @@ All API requests require authentication using encrypted request models. Contact 
 **IP Whitelist**
 To integrate OptimusPay API, kindly provide server outgoing IP to BAT Tech team for whitelisting purpose.
 
-OptimusPay Staging IP: 20.48.112.89
-OptimusPay Production IP: 13.78.60.236
+1. Staging IP: 20.48.112.89
+2. Production IP: 13.78.60.236
 
 **Domain**
-OptimusPay Development Domain: `https://optimuspay-mapi.devgambit.net/APIM`
-OptimusPay Staging Domain: `https://mapi.optimuspay88.com/APIM`
-OptimusPay Production Domain: `https://mapi.optimuspay168.com/APIM`
+1. Development: `https://optimuspay-mapi.devgambit.net/APIM`
+2. Staging: `https://mapi.optimuspay88.com/APIM`
+3. Production: `https://mapi.optimuspay168.com/APIM`
 
 **OptimusPay uses a dual-layer security approach:**
 1. **AES-256-CBC Encryption:** Protects data confidentiality
